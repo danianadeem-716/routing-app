@@ -1,0 +1,142 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: purple;
+  color: white;
+  height: 60px;
+  position: relative;
+}
+
+.logo {
+  border-radius: 50%;
+  margin-left: 2%;
+  object-fit: cover;
+  border: 1px solid black;
+  width: 60px;
+  height: 60px;
+}
+
+.navbar h1 {
+  margin-right: 40%;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 30px;
+  font-size: large;
+}
+
+.nav-links a:hover {
+  color: plum;
+}
+
+.nav-toggle {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.cart1 {
+  position: relative;
+  border: 2px solid white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  border: 1px solid plum;
+  border-radius: 50%;
+  background-color: plum;
+  color: white;
+  width: 20px;
+  height: 20px;
+  font-size: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Media Query */
+
+@media screen and (max-width: 1115px) {
+  .navbar h1 {
+    margin-right: auto;
+    font-size: 1.5rem;
+  }
+
+  .nav-links a {
+    margin-left: 20px;
+    font-size: medium;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .navbar h1 {
+    margin-right: auto;
+    font-size: 1.5rem;
+  }
+
+  .nav-links a {
+    margin-left: 20px;
+    font-size: medium;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .nav-toggle {
+    display: block;
+    color: white;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: purple;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    padding: 20px;
+    border-radius: 0 0 0 10px;
+    z-index: 100;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    margin: 10px 0;
+    font-size: medium;
+  }
+
+  .logo {
+    width: 40px;
+    height: 40px;
+  }
+
+  .cart1 {
+    padding: 8px 10px;
+    display: inline-flex;
+    width: 30%;
+  }
+
+  .cart-count {
+    top: -6px;
+    right: -6px;
+    width: 18px;
+    height: 18px;
+    font-size: 12px;
+  }
+}
